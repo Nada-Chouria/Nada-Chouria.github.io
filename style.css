@@ -1,0 +1,244 @@
+:root {
+  --blue: #1b4f8a;
+  --blue-deep: #0e2f57;
+  --sea: #2a8c9e;
+  --red: #c8102e;
+  --ink: #14233a;
+  --paper: #f5f8fc;
+  --white: #ffffff;
+
+  --font-display: "Bricolage Grotesque", "Trebuchet MS", sans-serif;
+  --font-body: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+
+  --radius-arch: 999px 999px 0 0;
+  --space: 1.5rem;
+
+  --bulma-primary-h: 214deg;
+  --bulma-primary-s: 67%;
+  --bulma-primary-l: 32%;
+  --bulma-family-primary: var(--font-body);
+  --bulma-body-color: var(--ink);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--white);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4,
+.title {
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--sea);
+  outline-offset: 2px;
+}
+.section--paper {
+  background: var(--paper);
+}
+
+.section__intro {
+  max-width: 40rem;
+  margin-bottom: var(--space);
+}
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding: 0.75rem 1.25rem;
+  background: var(--white);
+  border-bottom: 1px solid rgba(20, 35, 58, 0.1);
+}
+
+.topbar__brand {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--blue);
+}
+
+.topbar__links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 1.25rem;
+}
+
+.topbar__links a {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.topbar__links a:hover {
+  color: var(--blue);
+}
+
+.topbar__links .topbar__cta {
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  background: var(--blue);
+  color: var(--white);
+}
+
+.flag-stripe {
+  height: 6px;
+  background: linear-gradient(90deg, var(--red) 50%, var(--white) 50%);
+}
+.arch {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  width: 9rem;
+  height: 12rem;
+  padding-bottom: 1.25rem;
+  background: var(--blue);
+  border-radius: var(--radius-arch);
+  border: 6px solid var(--blue-deep);
+  color: var(--white);
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 800;
+}
+
+.timeline {
+  border-left: 3px solid var(--blue);
+  padding-left: 1.25rem;
+}
+
+.timeline__item {
+  margin-bottom: var(--space);
+}
+
+.timeline__date {
+  color: var(--sea);
+  font-weight: 700;
+}
+
+.card--lift .card-content {
+  min-height: 9rem;
+}
+
+.card__tag {
+  margin-bottom: 0.75rem;
+}
+
+.price {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: var(--blue);
+}
+
+.footer--deep {
+  background: var(--blue-deep);
+  color: var(--white);
+}
+
+.footer--deep a {
+  color: var(--white);
+  text-decoration: underline;
+}
+.photo {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: 12rem;
+  margin: 0;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  background-size: cover;
+  background-position: center;
+  color: var(--white);
+  overflow: hidden;
+}
+
+.photo__caption {
+  font-family: var(--font-display);
+  font-weight: 700;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.55);
+}
+
+.photo--sidi    { background-image: linear-gradient(160deg, #2f6fb5, #0e2f57); }
+.photo--carthage{ background-image: linear-gradient(160deg, #b9894b, #6b4a24); }
+.photo--djerba  { background-image: linear-gradient(160deg, #35aab8, #1b4f8a); }
+.photo--sahara  { background-image: linear-gradient(160deg, #d9a441, #9c5f1c); }
+.photo--eljem   { background-image: linear-gradient(160deg, #a89073, #5c4a36); }
+.photo--kairouan{ background-image: linear-gradient(160deg, #3a8f78, #17493c); }
+
+.hero--home {
+  background: var(--paper);
+}
+
+.hero--tunisie {
+  background: var(--white);
+  overflow: hidden;
+}
+.hero__arch {
+  max-width: 38rem;
+  margin: 0 auto;
+  padding: 6rem 1.5rem 2.5rem;
+  background: var(--blue);
+  border: 8px solid var(--blue-deep);
+  border-bottom: 0;
+  border-radius: var(--radius-arch);
+  color: var(--white);
+  text-align: center;
+}
+
+.hero__arch .title,
+.hero__arch .subtitle {
+  color: var(--white);
+}
+.modal:target {
+  display: flex;
+}
+
+.booking__form {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+@media (min-width: 769px) {
+  .arch {
+    width: 11rem;
+    height: 15rem;
+    font-size: 3.25rem;
+  }
+
+  .photo {
+    min-height: 15rem;
+  }
+
+  .hero__arch {
+    padding-top: 9rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .photo--wide {
+    min-height: 15rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}
